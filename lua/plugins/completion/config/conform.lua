@@ -9,7 +9,7 @@ return function()
 			htmldjango = { "prettierd" },
 			javascript = { "prettierd" },
 			jinja = { "djlint" },
-			json = { "biome" },
+			json = { "prettier" },
 			lua = { "stylua" },
 			markdown = { "markdown_prettier" },
 			proto = { "clang-format" },
