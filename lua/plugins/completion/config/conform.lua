@@ -19,9 +19,10 @@ return function()
 			sh = { "beautysh" },
 			sql = { "sql_formatter" },
 			toml = { "taplo" },
-			tsx = { "prettier" },
-			typescript = { "prettier" },
-			typescriptreact = { "prettier" },
+			ts = { "prettier_4tab" },
+			tsx = { "prettier_4tab" },
+			typescript = { "prettier_4tab" },
+			typescriptreact = { "prettier_4tab" },
 			yaml = { "prettier" },
 		},
 		default_format_opts = {
@@ -72,6 +73,14 @@ return function()
 					"--stdin-filepath",
 					"$FILENAME",
 					"-",
+				},
+			},
+
+			prettier_4tab = {
+				command = "prettier",
+				args = {
+					"--tab-width=4",
+					"$FILENAME",
 				},
 			},
 		},
