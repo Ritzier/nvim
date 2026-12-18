@@ -18,7 +18,7 @@ return function()
 			scss = { "prettierd" },
 			sh = { "beautysh" },
 			sql = { "sql_formatter" },
-			toml = { "taplo" },
+			toml = { "tombi" },
 			ts = { "prettier_4tab" },
 			tsx = { "prettier_4tab" },
 			typescript = { "prettier_4tab" },
@@ -60,20 +60,6 @@ return function()
 
 			leptosfmt = {
 				prepend_args = { "--config-file", config_path .. "leptosfmt.toml" },
-			},
-
-			taplo = {
-				args = {
-					"format",
-					-- Config path
-					"--config",
-					config_path .. "taplo.toml",
-
-					-- Write to the file
-					"--stdin-filepath",
-					"$FILENAME",
-					"-",
-				},
 			},
 
 			prettier_4tab = {

@@ -11,7 +11,7 @@ M["lsp_list"] = {
 	"pylsp",
 	"sqls",
 	"tailwindcss",
-	"taplo",
+	"tombi",
 	"ts_ls",
 	"yamlls",
 
